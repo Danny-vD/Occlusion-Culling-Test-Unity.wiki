@@ -101,7 +101,7 @@
 </li>
 <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Graphs">Comparing Graphs</a>
     <ul>
-      <li><a href="REPLACE HERE">Editor vs Build</a></li>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Editor-vs-Build">Editor vs Build</a></li>
     <ul>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-1-%5BStart%5D">Section 1 [Start]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-2-%5BFirst-Corner%5D">Section 2 [First Corner]</a></li>
