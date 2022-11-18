@@ -3,5 +3,5 @@ Seperate Graph:
 top: editor | bottom: development build
 
 Combined Graph (scaled for better comparison):
-![image](https://user-images.githubusercontent.com/39087133/202713371-63601a82-c316-470c-9132-e9c7e3ac355c.png)
+![image](https://user-images.githubusercontent.com/39087133/202714109-44218fd5-d006-49fa-ad1f-5c91e7015d7b.png)
 red: editor | green: development build
