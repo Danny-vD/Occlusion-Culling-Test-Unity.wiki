@@ -1,0 +1,1 @@
+Only buildings as occluder vs every object as occluder
