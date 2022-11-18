@@ -18,7 +18,7 @@ from [Unity forums](https://forum.unity.com/threads/profiler-gfx-waitforpresent-
 
 > Gfx.WaitForPresent: When the main thread is ready to start rendering the next frame, but the render thread has not finished waiting on the GPU to Present the frame. This might indicate that your game is GPU bound. Look at the Timeline view to see if the render thread is simultaneously spending time in Gfx.PresentFrame. If the render thread is still spending time in Camera.Render, your game is CPU bound and e.g. spending to much time sending draw calls/textures to the GPU.
 
-So to summarize: if the timeline reveals that we're waiting on `Gfx.PresentFrame` then we're waiting on the GPU.
+So to summarize: if the timeline reveals that we're waiting on `Gfx.PresentFrame` then we are waiting on the GPU.
 But if the timeline reveals that we are waiting for `Camera.Render`, then we are spending too much time on sending draw calls to the CPU
 
 Timeline for the respective frame:
