@@ -103,7 +103,7 @@
     <ul>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Editor-vs-Build">Editor vs Build</a></li>
     <ul>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-1-%5BStart%5D">Section 1 [Start]</a></li>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Editor-vs-Build-%5BSection-1%5D">Section 1 [Start]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-2-%5BFirst-Corner%5D">Section 2 [First Corner]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-3-%5BBlock1%5D">Section 3 [Block1]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-4-%5BColaBottle%5D">Section 4 [ColaBottle]</a></li>
