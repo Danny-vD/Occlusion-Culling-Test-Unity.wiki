@@ -1,4 +1,4 @@
-Combined Graph:
+Seperate Graph:
 ![image](https://user-images.githubusercontent.com/39087133/202724642-b67216bc-752c-4635-b7dc-430c4b238dbf.png)
 Top: Default | Bottom: Low threshold [N.B. bottom 1ms line added manually for convenience]
 
@@ -8,6 +8,7 @@ Further analysis reveals the peak is caused by `Gfx.WaitForPresentOnGfxThread`
 
 from [Unity forums](https://forum.unity.com/threads/profiler-gfx-waitforpresent-and-editorloop-too-high-with-vsync-off.620854/) <Feb 20, 2019>:
 > As for GFX.WaitForPresent, here is an excerpt of some upcoming change to the documentation around this often confusing topic:
+
 > WaitForTargetFPS: Time spent waiting for the targeted FPS specified by [Application.targetFrameRate](https://docs.unity3d.com/2018.3/Documentation/ScriptReference/Application-targetFrameRate.html). The Editor doesn’t VSync on the GPU and instead also uses WaitForTargetFPS to simulate the delay for VSync.
 
 > Gfx.ProcessCommands: This sample on the render thread encompasses all processing of the Rendering commands on the render thread. Some of that time might be spend waiting for VSync or new commands from the main thread, which can be seen from it’s child sample Gfx.WaitForPresent.
