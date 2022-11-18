@@ -24,4 +24,8 @@ But if the timeline reveals that we are waiting for `Camera.Render`, then we are
 Timeline for the respective frame:
 ![image](https://user-images.githubusercontent.com/39087133/202725596-dcef9877-484b-4410-9d69-80dd9f54eb0c.png)
 
-We can see that the render thread is working on (among others) `Camera.Render`, therefore it is spending too much time sending draw calls to the CPU
+We can see that the render thread is working on (among others) `Camera.Render`, therefore it is spending too much time sending draw calls to the CPU.
+
+### Preliminary Conclusion:
+It would seem that the peak just happened at an unfortunate time with nothing indicating it was caused by the backface threshold.
+Therefore it seems that it's save to say that the backface threshold has little to no effect in this section.
