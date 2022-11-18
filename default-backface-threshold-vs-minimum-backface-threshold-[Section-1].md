@@ -1,4 +1,4 @@
-Combined Graph:
+Seperate Graph:
 ![image](https://user-images.githubusercontent.com/39087133/202722185-6827ffdf-6293-44b2-a273-b83f8d0de58e.png)
 Top: Default | Bottom: Low Threshold
 
