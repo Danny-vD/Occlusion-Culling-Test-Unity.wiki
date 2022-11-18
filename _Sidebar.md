@@ -1,4 +1,4 @@
-[Home](https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/What-Does-the-Scene-Look-Like%3F)
+[Home](https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki)
 
 <ul>
   <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/What-Does-the-Scene-Look-Like">What Does the Scene Look Like?</a>
