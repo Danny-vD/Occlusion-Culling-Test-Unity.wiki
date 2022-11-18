@@ -1,0 +1,1 @@
+In the next couple sections I will explain various ways of setup for occlusion culling and show the graphs for each section
