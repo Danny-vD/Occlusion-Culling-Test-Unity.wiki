@@ -6,5 +6,4 @@ There are 9 of these points in total (and therefore 9 graphs per flythrough). Th
 
 The 9 sections will be described in detail in the next pages.
 
-
-![CameraPath](https://user-images.githubusercontent.com/39087133/202696935-bc8430bd-412a-4e87-872d-4ac1a45f8b0e.png)
+![CameraPath](https://user-images.githubusercontent.com/39087133/202697371-9e047c9d-6a4d-41b3-b375-b3382b19520e.png)
