@@ -5,3 +5,6 @@ top: editor | bottom: development build
 Combined Graph (scaled for better comparison):
 ![image](https://user-images.githubusercontent.com/39087133/202714109-44218fd5-d006-49fa-ad1f-5c91e7015d7b.png)
 red: editor | green: development build
+
+Analysis:
+With times that are around 2ms higher, the development build seems to be doing worse than the editor further sections will have to reveal whether this behaviour stays
