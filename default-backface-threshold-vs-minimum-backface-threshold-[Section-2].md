@@ -1,6 +1,6 @@
 Combined Graph:
 ![image](https://user-images.githubusercontent.com/39087133/202724642-b67216bc-752c-4635-b7dc-430c4b238dbf.png)
-Top: Default | Bottom: Low threshold
+Top: Default | Bottom: Low threshold [N.B. bottom 1ms line added manually for convenience]
 
 Further analysis reveals the peak is caused by `Gfx.WaitForPresentOnGfxThread`
 
