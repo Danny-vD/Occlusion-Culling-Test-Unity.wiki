@@ -99,5 +99,10 @@
 </li>
     </ul>
 </li>
+<li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Graphs">Comparing Graphs</a>
+    <ul>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-1-%5BStart%5D">Editor vs Build</a></li>
+    </ul>
+</li>
 <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Why-did-you-not-make-use-of-the-'Rendering'-module-in-the-profiler%3F">Why did you not make use of the 'Rendering' module in the profiler?</a></li>
 </ul>
