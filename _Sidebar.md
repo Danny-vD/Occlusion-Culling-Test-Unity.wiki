@@ -1,5 +1,5 @@
-[Home](https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki)
 <ul>
+<li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki">Home</a></li>
   <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/What-Does-the-Scene-Look-Like%3F">What Does the Scene Look Like?</a>
     <ul>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-1-%5BStart%5D">Section 1 [Start]</a></li>
