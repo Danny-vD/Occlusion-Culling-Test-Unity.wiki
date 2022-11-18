@@ -113,7 +113,7 @@
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-8-%5BZoomOut%5D">Section 8 [ZoomOut]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-9-%5BDrop%5D">Section 9 [Drop]</a></li>
     </ul>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/default-backface-threshold-vs-minimum-backface-threshold">Default vs minimum backface threshold</a></li>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/default-backface-threshold-vs-minimum-backface-threshold">Default vs minimum backface threshold</a>
     <ul>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/default-backface-threshold-vs-minimum-backface-threshold-%5BSection-1%5D">Section 1 [Start]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/default-backface-threshold-vs-minimum-backface-threshold-%5BSection-2%5D">Section 2 [First Corner]</a></li>
@@ -126,7 +126,7 @@
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-9-%5BDrop%5D">Section 9 [Drop]</a></li>
     </ul>
 </li>
-<li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/default-backface-threshold-vs-minimum-backface-threshold">Default vs All Occluder</a></li>
+<li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/default-backface-threshold-vs-minimum-backface-threshold">Default vs All Occluder</a>
     <ul>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/default-backface-threshold-vs-minimum-backface-threshold-%5BSection-1%5D">Section 1 [Start]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/default-backface-threshold-vs-minimum-backface-threshold-%5BSection-2%5D">Section 2 [First Corner]</a></li>
