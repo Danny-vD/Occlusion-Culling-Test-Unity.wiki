@@ -1,9 +1,9 @@
 Separate Graph:
-
-top: editor [0] | bottom: development build [0]
+![4_ColaBottleC](https://user-images.githubusercontent.com/106534414/206242175-05dba902-8c81-4ab2-8f44-138cc8313f16.png)
+top: editor [2050] | bottom: development build [2446]
 
 Combined Graph (scaled for better comparison):
-
+![4_ColaBottleO](https://user-images.githubusercontent.com/106534414/206242196-6d5ebaee-60eb-4c08-8086-1150004612f0.png)
 green: editor | red: development build
 
 Analysis:
