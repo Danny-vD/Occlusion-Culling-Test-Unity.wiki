@@ -1,9 +1,9 @@
 Separate Graph:
-
-top: editor [0] | bottom: development build [0]
+![2_FirstCornerC](https://user-images.githubusercontent.com/106534414/206240351-783c02d8-c772-48cd-aa79-0c35a2405f94.png)
+top: editor [353] | bottom: development build [326]
 
 Combined Graph (scaled for better comparison):
-
+![2_FirstCornerO](https://user-images.githubusercontent.com/106534414/206240369-b3db1af9-12f5-41ff-a4b9-dbf388e6726d.png)
 green: editor | red: development build
 
 Analysis:
