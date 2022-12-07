@@ -1,9 +1,9 @@
 Separate Graph:
 
-top: editor [0] | bottom: development build [0]
+top: occlusion culling OFF [0] | bottom: occlusion culling ON [0]
 
 Combined Graph (scaled for better comparison):
 
-green: editor | red: development build
+green: occlusion culling OFF | red: occlusion culling ON
 
 Analysis:
