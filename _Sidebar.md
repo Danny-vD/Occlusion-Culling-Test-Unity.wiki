@@ -44,7 +44,6 @@
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-4-%5BColaBottle%5D">Angle 4 [OccludeAll]</a></li>
     </ul>
 </li>
-
     </ul>
 </li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki">Viewvolumes</a>
@@ -79,7 +78,6 @@
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-4-%5BColaBottle%5D">Angle 4 [OccludeAll]</a></li>
     </ul>
 </li>
-
     </ul>
 </li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki">Development Build</a>
