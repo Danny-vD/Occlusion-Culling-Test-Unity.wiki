@@ -38,10 +38,10 @@
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Baseline_Section-9-%5BDrop%5D">Section 9 [Drop]</a></li>
 <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/What-Does-the-Scene-Look-Like%3F">Fixed Angles</a>
     <ul>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-1-%5BStart%5D">Angle 1 [PizzaCorner]</a></li>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-2-%5BFirst-Corner%5D">Angle 2 [CityView]</a></li>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-3-%5BBlock1%5D">Angle 3 [Water]</a></li>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-4-%5BColaBottle%5D">Angle 4 [OccludeAll]</a></li>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Baseline_Angle-1-%5BPizzaCorner%5D">Angle 1 [PizzaCorner]</a></li>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Baseline_Angle-2-%5BCityView%5D">Angle 2 [CityView]</a></li>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Baseline_Angle-3-%5BWater%5D">Angle 3 [Water]</a></li>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Baseline_Angle-4-%5BOccludeAll%5D">Angle 4 [OccludeAll]</a></li>
     </ul>
 </li>
     </ul>
@@ -72,10 +72,10 @@
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Low-BackfaceThreshold_Section-9-%5BDrop%5D">Section 9 [Drop]</a></li>
 <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/What-Does-the-Scene-Look-Like%3F">Fixed Angles</a>
     <ul>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-1-%5BStart%5D">Angle 1 [PizzaCorner]</a></li>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-2-%5BFirst-Corner%5D">Angle 2 [CityView]</a></li>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-3-%5BBlock1%5D">Angle 3 [Water]</a></li>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-4-%5BColaBottle%5D">Angle 4 [OccludeAll]</a></li>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Low-BackfaceThreshold_Angle-1-%5BPizzaCorner%5D">Angle 1 [PizzaCorner]</a></li>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Low-BackfaceThreshold_Angle-2-%5BCityView%5D">Angle 2 [CityView]</a></li>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Low-BackfaceThreshold_Angle-3-%5BWater%5D">Angle 3 [Water]</a></li>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Low-BackfaceThreshold_Angle-4-%5BOccludeAll%5D">Angle 4 [OccludeAll]</a></li>
     </ul>
 </li>
     </ul>
@@ -108,10 +108,10 @@
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Everything-Occludes_Section-9-%5BDrop%5D">Section 9 [Drop]</a></li>
 <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/What-Does-the-Scene-Look-Like%3F">Fixed Angles</a>
     <ul>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-1-%5BStart%5D">Angle 1 [PizzaCorner]</a></li>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-2-%5BFirst-Corner%5D">Angle 2 [CityView]</a></li>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-3-%5BBlock1%5D">Angle 3 [Water]</a></li>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-4-%5BColaBottle%5D">Angle 4 [OccludeAll]</a></li>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Everything-Occludes_Angle-1-%5BPizzaCorner%5D">Angle 1 [PizzaCorner]</a></li>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Everything-Occludes_Angle-2-%5BCityView%5D">Angle 2 [CityView]</a></li>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Everything-Occludes_Angle-3-%5BWater%5D">Angle 3 [Water]</a></li>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Everything-Occludes_Angle-4-%5BOccludeAll%5D">Angle 4 [OccludeAll]</a></li>
     </ul>
 </li>
     </ul>
@@ -129,10 +129,10 @@
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Nothing-Occludes_Section-9-%5BDrop%5D">Section 9 [Drop]</a></li>
 <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/What-Does-the-Scene-Look-Like%3F">Fixed Angles</a>
     <ul>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-1-%5BStart%5D">Angle 1 [PizzaCorner]</a></li>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-2-%5BFirst-Corner%5D">Angle 2 [CityView]</a></li>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-3-%5BBlock1%5D">Angle 3 [Water]</a></li>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-4-%5BColaBottle%5D">Angle 4 [OccludeAll]</a></li>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Nothing-Occludes_Angle-1-%5BPizzaCorner%5D">Angle 1 [PizzaCorner]</a></li>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Nothing-Occludes_Angle-2-%5BCityView%5D">Angle 2 [CityView]</a></li>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Nothing-Occludes_Angle-3-%5BWater%5D">Angle 3 [Water]</a></li>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Nothing-Occludes_Angle-4-%5BOccludeAll%5D">Angle 4 [OccludeAll]</a></li>
     </ul>
 </li>
     </ul>
