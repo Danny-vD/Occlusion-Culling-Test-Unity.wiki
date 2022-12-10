@@ -1,5 +1,9 @@
-Combined Graph:
-![image](https://user-images.githubusercontent.com/39087133/202730755-6a2242e3-fccd-4ee4-80df-5c875d36bf4f.png)
-Top: Default | Bottom: Low Threshold
+Separate Graph:
+![3_Block1C](https://user-images.githubusercontent.com/106534414/206855841-d98baa1a-107b-4fba-b67c-15f2d2c4cb1c.png)
+top: default [3085] | bottom: minimum backface threshold [2935]
+
+Combined Graph (scaled for better comparison):
+![3_Block1O](https://user-images.githubusercontent.com/106534414/206855846-ff92fde3-0a20-4615-8a13-2ca1b19ce71d.png)
+green: default | red: minimum backface threshold
 
 Analysis: Graphs are identical, theshold has no effect for this section.
