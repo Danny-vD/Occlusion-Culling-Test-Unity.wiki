@@ -1,9 +1,9 @@
 Separate Graph:
-![7_Block2C](https://user-images.githubusercontent.com/106534414/205964915-95da3858-4f43-4b0d-ae9e-bc12f1033b10.png)
+![7_BlockBaselineC](https://user-images.githubusercontent.com/106534414/206860615-8f63d5ac-0374-4da6-9474-8d68f4c46a3f.png)
 top: occlusion culling OFF [1902] | bottom: occlusion culling ON [3220]
 
 Combined Graph (scaled for better comparison):
-![7_Block2O](https://user-images.githubusercontent.com/106534414/205964932-94afbd01-1490-4f25-aac4-20964424aeca.png)
+![7_BlockBaselineO](https://user-images.githubusercontent.com/106534414/206860626-2ba2c911-0926-433e-a851-e5abccb08085.png)
 green: occlusion culling OFF | red: occlusion culling ON
 
 Analysis:
