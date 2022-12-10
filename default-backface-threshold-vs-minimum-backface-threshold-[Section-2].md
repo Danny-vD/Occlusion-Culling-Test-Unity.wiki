@@ -1,6 +1,10 @@
-Seperate Graph:
-![image](https://user-images.githubusercontent.com/39087133/202724642-b67216bc-752c-4635-b7dc-430c4b238dbf.png)
-Top: Default | Bottom: Low threshold [N.B. bottom 1ms line added manually for convenience]
+Separate Graph:
+![2_FirstCornerC](https://user-images.githubusercontent.com/106534414/206855809-5b63a525-912d-42a3-b7d4-fc62eea9fedc.png)
+top: default [344] | bottom: minimum backface threshold [326]
+
+Combined Graph (scaled for better comparison):
+![2_FirstCornerO](https://user-images.githubusercontent.com/106534414/206855815-e8c60da1-5ed6-4f2b-84bf-39a60999e5d0.png)
+green: default | red: minimum backface threshold
 
 Analysis: The graphs are almost identical except for a 10ms peak in the bottom graph (see explanation below)
 
