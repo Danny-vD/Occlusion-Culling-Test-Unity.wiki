@@ -5,8 +5,8 @@ As the camera proceeds to fly down the street it takes a quick peek at a group o
 ![Picture2](https://user-images.githubusercontent.com/39087133/202700229-25b6193f-f518-493a-b1bb-2203a7d3edec.png)
 
 ### Occlusion Details
-While looking at the buildings the camera is almost completely occluded, while just over half of the city is in view
+While looking at the buildings the camera is almost completely occluded, while just over half of the city is in view.
 
-When the long street is revealed, a relatively small part is occluded while about half of the city is in view
+When the long street is revealed, a relatively small part is occluded while about half of the city is in view.
 
-When the camera looks at the skyscrapers and backwards, there is a lot of occlusion and about 1/4 of the city is in view
+When the camera looks at the skyscrapers and backwards, there is a lot of occlusion and about 1/4 of the city is in view.
