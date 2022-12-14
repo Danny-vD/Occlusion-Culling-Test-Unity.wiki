@@ -95,7 +95,7 @@
 </li>
     </ul>
 </li>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Everything-Occludes">Everything Occludes</a>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Everything-Occludes">Everything Occludes [INVALID]</a>
     <ul>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Everything-Occludes_Section-1-%5BStart%5D">Section 1 [Start]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Everything-Occludes_Section-2-%5BFirst-Corner%5D">Section 2 [First Corner]</a></li>
@@ -166,7 +166,7 @@
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Def-vs-Min_Section-9-%5BDrop%5D">Section 9 [Drop]</a></li>
     </ul>
 </li>
-<li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Default-vs-All-Occluder">Baseline vs All Occluder</a>
+<li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Default-vs-All-Occluder">Baseline vs All Occluder [INVALID]</a>
     <ul>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Def-vs-All_Section-1-%5BStart%5D">Section 1 [Start]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Def-vs-All_Section-2-%5BFirst-Corner%5D">Section 2 [First Corner]</a></li>
