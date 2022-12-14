@@ -10,4 +10,6 @@ After that it flies backwards towards the position where it can see the entire c
 
 [44.4% - 55.5%] Once the camera is close to the building at the start, the entire view is occluded while half the city is in view.
 
+[55.5% - 88.8%] As the camera moves into position to look at the corner, half the city stays in view while the left side of the camera is occluded by buildings. As the camera moves backwards more and more of the city is revealed.
+
 [88.8% - 100%] While overlooking the corner, half the city is in view again but only 1/4 of the objects are occluded.
