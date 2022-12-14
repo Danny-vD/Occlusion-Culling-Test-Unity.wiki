@@ -46,7 +46,7 @@
 </li>
     </ul>
 </li>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Viewvolumes">Viewvolumes</a>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Viewvolumes">View Volumes</a>
     <ul>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Viewvolumes_Section-1-%5BStart%5D">Section 1 [Start]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Viewvolumes_Section-2-%5BFirst-Corner%5D">Section 2 [First Corner]</a></li>
@@ -179,7 +179,7 @@
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Def-vs-All_Section-9-%5BDrop%5D">Section 9 [Drop]</a></li>
     </ul>
 </li>
-<li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Default-vs-All-Occluder">Baseline vs Viewvolumes</a>
+<li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Default-vs-All-Occluder">Baseline vs View Volumes</a>
     <ul>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Def-vs-All_Section-1-%5BStart%5D">Section 1 [Start]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Def-vs-All_Section-2-%5BFirst-Corner%5D">Section 2 [First Corner]</a></li>
