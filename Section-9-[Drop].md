@@ -1,4 +1,4 @@
-Length: 9 seconds
+Length: 5 seconds
 
 The idea behind this section is that it starts with an angle that sees the most city and then occludes it without changing that angle too much
 
