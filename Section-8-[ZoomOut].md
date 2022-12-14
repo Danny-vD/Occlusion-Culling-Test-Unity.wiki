@@ -5,4 +5,4 @@ The idea is that the camera goes backward in such as a way that increasingly mor
 ![Picture7](https://user-images.githubusercontent.com/39087133/202701541-b640a6af-510a-4494-aea3-7d44e3e78276.png)
 
 ### Occlusion Details
-[0% - 100%] While the camera starts with a lot of occlusion and overlooking half the city, this builds up overtime to barely any occlusion and overlooking the entire city.
+[0% - 100%] While the camera starts with a lot of occlusion and overlooking half the city, this builds up over time to barely any occlusion and overlooking the entire city.
