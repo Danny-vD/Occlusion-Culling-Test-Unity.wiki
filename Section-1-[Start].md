@@ -3,8 +3,10 @@ At the end of the block, the camera rotates towards the water (the end of the ci
 ![Picture1](https://user-images.githubusercontent.com/39087133/202699030-674ed12c-4985-4268-ad29-20c94e3785db.png)
 
 ### Occlusion Details
-While overlooking the city, there is not much occlusion but a lot of objects are in view.
+While overlooking the city, there is an neglegiable amount of occlusion but this quickly increases as the camera moves down; the entire city is in view.
 
-while moving down the street, the camera is almost completely occluded but there are a lot of objects behind the buildings.
+while moving down the street, the camera is almost completely occluded while the entire city is in view.
 
-While looking at the water and the construction site, the camera is not occluded at all and there are very few objects in view.
+As the camera reaches the corner, the buildings in the background can be seen but most of the city is occluded; the entire city is in view.
+
+While looking at the water and the construction site, the camera is not occluded at all and there are very few objects in view as the camera is mostly looking away from the city.
