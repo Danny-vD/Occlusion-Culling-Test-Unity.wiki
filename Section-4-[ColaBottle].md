@@ -1,3 +1,5 @@
+Length: 8.76 seconds (rounded up to 9 for % calculations)
+
 The camera rotates while remaining mostly stationary in the intersection that is in the middle of the city.
 It starts off by looking in the direction where it came from, after which it slowly rotates clockwise by looking at the cola bottle on top of a skyscraper and continuing its turn by looking at a billboard.
 At the end the camera looks into a street that leads out of the city.
