@@ -1,4 +1,4 @@
-Length: 5.5 Seconds
+Length: 5.5 seconds
 
 This section directly follows after the last.
 The idea is that the camera goes backward in such as a way that increasingly more of the city is revealed.
