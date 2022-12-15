@@ -11,7 +11,7 @@
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-7-%5BBlock2%5D">Section 7 [Block2]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-8-%5BZoomOut%5D">Section 8 [ZoomOut]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Section-9-%5BDrop%5D">Section 9 [Drop]</a></li>
-<li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/What-Does-the-Scene-Look-Like%3F">Fixed Angles</a>
+<li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Fixed-Angles">Fixed Angles</a>
     <ul>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Angle-1-%5BPizzaCorner%5D">Angle 1 [PizzaCorner]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Angle-2-%5BCityView%5D">Angle 2 [CityView]</a></li>
