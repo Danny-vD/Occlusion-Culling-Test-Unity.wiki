@@ -7,7 +7,7 @@ Combined Graph (scaled for better comparison):
 green: occlusion culling OFF | red: occlusion culling ON
 
 ### Graph Details
-[0% - 33.3%] While overlooking the city, there is an neglegiable amount of occlusion but this quickly increases as the camera moves down; the entire city is in view.
+[0% - 33.3%] While overlooking the city, there is a small amount of occlusion but this quickly increases as the camera moves down; the entire city is in view.
 
 [33.3% - 66.6%] while moving down the street, the camera is almost completely occluded while the entire city is in view.
 
