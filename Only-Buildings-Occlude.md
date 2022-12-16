@@ -31,6 +31,6 @@ Occluders are:
 And lastly:
 * All occluders are added as occludees
 
-## Why do some buildings not occlude?
+### Why do some buildings not occlude?
 These buildings have a transparent element in them, in the case of the offices and shops these are glass windows.
 But the city hall has open areas between the building and the pillars.
