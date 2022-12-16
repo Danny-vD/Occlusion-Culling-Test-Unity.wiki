@@ -1,1 +1,1 @@
--
+Unity has a component called an '[Occlusion Area](https://docs.unity3d.com/Manual/class-OcclusionArea.html)', these 
