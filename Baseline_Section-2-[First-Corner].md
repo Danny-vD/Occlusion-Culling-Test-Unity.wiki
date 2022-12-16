@@ -4,5 +4,3 @@ top: occlusion culling OFF [356] | bottom: occlusion culling ON [344]
 
 ![2_FirstCornerO](https://user-images.githubusercontent.com/106534414/205962268-463da162-a5c6-463f-8a23-8596dd6847e3.png)
 green: occlusion culling OFF | red: occlusion culling ON
-
-Analysis:
