@@ -1,1 +1,23 @@
--
+In this setupp only buildings can occlude other objects (for the purposes of occlusion culling) and everything can be occluded.
+
+This is setup according to the following rules (in order):
+
+Occludees are:
+
+* Props ('prop' in the name)
+* Environment ('env' in the name)
+* 'FireEscape'
+* 'Roof Access'
+* 'City Hall'
+* 'OfficeSquare Base' (and the glass)
+* 'Shop' (and the glass)
+* 'Octagon Base' (and the glass)
+* 'OfficeRound' (and the glass)
+
+Occluders are:
+
+* Anything that is not an occludee AND is active in the scene AND does not have 'veh' in the name
+
+
+![image](https://user-images.githubusercontent.com/39087133/208084491-1b12c610-4a44-4ef4-8aa9-27b60ce70602.png)
+[-static=16 and active=true and is:child and -veh]
