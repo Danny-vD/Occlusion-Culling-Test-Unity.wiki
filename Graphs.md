@@ -10,6 +10,7 @@ For the 'seperate graph', the amount of frames that the graph represents is ment
 
 ### Good to know
 A nice thing about the combined graph is that you can see in one glance whether occlusion culling is effective or not:
+
 If the green colour is the topmost colour, then occlusion culling is effective, because the OFF graph has a longer frame time.
 
 If the red colour is the topmost colour, then occlusion culling is not effective, because the ON graph has a longer frame time.
