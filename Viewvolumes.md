@@ -1,6 +1,6 @@
 Unity has a component called an '[Occlusion Area](https://docs.unity3d.com/Manual/class-OcclusionArea.html)', these can be used to define a volume where the camera will most likely be during runtime. If the camera is within one of these volumes, occlusion culling will have a higher precision.
 
-Excempt from Unity documentation:
+Excerpt from Unity documentation:
 > Use the Occlusion Area component to define View Volumes in the occlusion culling
 >  system. View Volumes are areas of the Scene
 >  where the Camera
