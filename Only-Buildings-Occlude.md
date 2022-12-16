@@ -23,5 +23,10 @@ Occluders are:
 [-static=16 and active=true and is:child and -veh]
 
 * any model that uses mesh 'SM_Bld_Shop_06.fbx'
+
+
 ![image](https://user-images.githubusercontent.com/39087133/208085159-71018f8d-7063-4c1a-8e84-c258e7506e20.png)
 [h: #Mesh="Assets/ExternalAssets/PolygonCity/Models/SM_Bld_Shop_06.fbx"]
+
+And lastly:
+* All occluders are added as occludees
