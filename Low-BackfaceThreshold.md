@@ -1,1 +1,5 @@
--
+Unity documentation about backface threshold:
+
+> Unity’s occlusion uses a data size optimization which reduces unnecessary details by testing backfaces. The default value of 100 is robust and never removes backfaces from the dataset. A value of 5 would aggressively reduce the data based on locations with visible backfaces. The idea is that typically, valid camera positions would not normally see many backfaces - for example, the view of the underside of a terrain, or the view from within a solid object that you should not be able to reach. With a threshold lower than 100, Unity will remove these areas from the dataset entirely, thereby reducing the data size for the occlusion.
+
+The following graphs are generated with the minimum threshold which can then be compared to see if there is any performance impact between maximum threshold (the default) and the minimum threshold.
