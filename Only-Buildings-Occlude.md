@@ -21,3 +21,5 @@ Occluders are:
 
 ![image](https://user-images.githubusercontent.com/39087133/208084491-1b12c610-4a44-4ef4-8aa9-27b60ce70602.png)
 [-static=16 and active=true and is:child and -veh]
+
+* any model that uses mesh 'SM_Bld_Shop_06.fbx'
