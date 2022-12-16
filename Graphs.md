@@ -15,6 +15,8 @@ If the green colour is the topmost colour, then occlusion culling is effective, 
 
 If the red colour is the topmost colour, then occlusion culling is not effective, because the ON graph has a longer frame time.
 
+***
+
 ### A note about the Unity profiler
 The profiler can only show between 300 and 2000 frames in a single graph (with no option to pan between the data)
 Because of this, any section that has less than 300 or more than 2000 frames in the graph will have a slightly shifted graph when compared to another graph that is within these limits.
