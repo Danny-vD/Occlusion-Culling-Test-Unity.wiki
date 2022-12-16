@@ -14,3 +14,11 @@ A nice thing about the combined graph is that you can see in one glance whether 
 If the green colour is the topmost colour, then occlusion culling is effective, because the OFF graph has a longer frame time.
 
 If the red colour is the topmost colour, then occlusion culling is not effective, because the ON graph has a longer frame time.
+
+### A note about the Unity profiler
+The profiler can only show between 300 and 2000 frames in a single graph (with no option to pan between the data)
+Because of this, any section that has less than 300 or more than 2000 frames in the graph will have a slightly shifted graph when compared to another graph that is within these limits.
+
+A graph with less than 300 frames will have a whitespace on the left of the graph (this will be edited out in further sections by scaling the graph)
+
+A graph with more than 2000 frames will show only the last 2000 frames, any frames before that will not be shown.
