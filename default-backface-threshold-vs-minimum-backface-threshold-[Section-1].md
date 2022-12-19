@@ -6,6 +6,7 @@ Combined Graph (scaled for better comparison):
 ![1_StartO](https://user-images.githubusercontent.com/106534414/206855758-f17f0987-f45b-4fc8-a943-e44d55deab10.png)
 green: default | red: minimum backface threshold
 
-Analysis: Both graphs are almost completely identical, there's nothing special to see in this comparison
-
 N.B. The shift in the graph is caused by the profiler only being able to show between 300-2000 frames, any results below or above that would cause a shift in the graphs.
+
+### Analysis
+Both graphs are almost completely identical, there's nothing special to see in this comparison
