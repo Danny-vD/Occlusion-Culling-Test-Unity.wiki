@@ -1,4 +1,4 @@
-In the next couple sections I will explain various ways of setup for occlusion culling and show the graphs for each section.
+In the next couple chapters I will explain various ways of setup for occlusion culling and show the graphs for each section.
 These graphs can then be compared against eachother to see when occlusion culling is the most (in)efficient.
 
 The sections will show a 'seperate graph' where the OFF and ON graphs are displayed seperately and a 'combined graph' where the OFF and ON graph are scaled in such a way that comparisons are easier to make and laid on top of eachother.
