@@ -139,7 +139,7 @@
 </li>
     </ul>
 </li>
-<li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Graphs">Comparing Graphs</a>
+<li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Comparing-Graphs">Comparing Graphs</a>
     <ul>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Editor-vs-Build">Editor vs Build</a></li>
     <ul>
