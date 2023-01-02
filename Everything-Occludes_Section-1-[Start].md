@@ -1,5 +1,6 @@
 Separate Graph:
-![1_StartC](https://user-images.githubusercontent.com/106534414/206521955-10060ec0-b347-4121-8a34-d2719a1abd97.png)
+![image](https://user-images.githubusercontent.com/39087133/210277462-933965db-d37c-4f35-9d8e-3a156f5ed10b.png)
+
 top: occlusion culling OFF [2372] | bottom: occlusion culling ON [3275]
 
 Combined Graph (scaled for better comparison):
