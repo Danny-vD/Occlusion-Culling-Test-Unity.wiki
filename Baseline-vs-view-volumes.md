@@ -1,0 +1,1 @@
+By comparing viewvolume graphs against the baseline graphs, we can figure out if and how much more effiecient it is to spent extra time on placing view volumes manually in a scene.
