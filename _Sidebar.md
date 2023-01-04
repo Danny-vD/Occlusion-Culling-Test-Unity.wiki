@@ -183,7 +183,7 @@
     <ul>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Baseline-vs-ViewVolumes-Section_1-%5BStart%5D">Section 1 [Start]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Baseline-vs-ViewVolumes-Section_2-%5BFirstCorner%5D">Section 2 [First Corner]</a></li>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Def-vs-All_Section-3-%5BBlock1%5D">Section 3 [Block1]</a></li>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Baseline-vs-ViewVolumes-Section_3-%5BBlock1%5D">Section 3 [Block1]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Def-vs-All_Section-4-%5BColaBottle%5D">Section 4 [ColaBottle]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Def-vs-All_Section-5-%5BPizzaCorner%5D">Section 5 [PizzaCorner]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Def-vs-All_Section-6-%5BWater%5D">Section 6 [Water]</a></li>
