@@ -1,7 +1,7 @@
-Seperate Graph
+Seperate Graph:
 [insert image]
 top: Baseline | Bottom: View volumes
 
-Combined Graph
+Combined Graph:
 [insert graph]
-green: baseline | Red: view volumes
+green: Baseline | Red: View Volumes
