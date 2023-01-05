@@ -1,6 +1,6 @@
 Separate Graph:
-![2_FirstCornerC](https://user-images.githubusercontent.com/106534414/206856022-e2ceb841-7f29-43aa-8ac1-2ff23c246bd4.png)
-top: default [344] | bottom: all occluder [377]
+![image](https://user-images.githubusercontent.com/39087133/210868509-dd10f2b7-f0ef-4c22-8c7f-c2df21fa966e.png)
+top: default [344] | bottom: all occluder [355]
 
 Combined Graph (scaled for better comparison):
 ![2_FirstCornerO](https://user-images.githubusercontent.com/106534414/206856027-71421149-cd37-470f-9589-b38ff8169c75.png)
