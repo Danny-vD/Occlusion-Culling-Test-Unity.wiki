@@ -179,7 +179,7 @@
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Def-vs-All_Section-9-%5BDrop%5D">Section 9 [Drop]</a></li>
 <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Nothing-Occludes_Fixed-Angles">Fixed Angles</a>
     <ul>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Nothing-Occludes_Angle-1-%5BPizzaCorner%5D">Angle 1 [PizzaCorner]</a></li>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Baseline-vs-All-Occluder-Angle-1-%5BPizzaCorner%5D">Angle 1 [PizzaCorner]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Nothing-Occludes_Angle-2-%5BCityView%5D">Angle 2 [CityView]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Nothing-Occludes_Angle-3-%5BWater%5D">Angle 3 [Water]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Nothing-Occludes_Angle-4-%5BOccludeAll%5D">Angle 4 [OccludeAll]</a></li>
