@@ -1,5 +1,5 @@
 Seperate Graph:
-[insert image]
+![Water](https://user-images.githubusercontent.com/39270373/210874477-345a7ae3-24a1-4deb-af69-5a66b658d480.png)
 top: Baseline | Bottom: View volumes
 
 Combined Graph:
