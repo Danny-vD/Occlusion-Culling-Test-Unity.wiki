@@ -5,7 +5,7 @@ Separate Graph:
 top: occlusion culling OFF [347] | bottom: occlusion culling ON [377]
 
 Combined Graph (scaled for better comparison):
-![2_FirstCornerO](https://user-images.githubusercontent.com/106534414/206522210-120a46c2-64da-473a-9132-fc802a334ee9.png)
+![image](https://user-images.githubusercontent.com/39087133/210838199-e404bda8-3f86-441b-8e24-e47a75af4483.png)
 green: occlusion culling OFF | red: occlusion culling ON
 
 Analysis:
