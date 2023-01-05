@@ -4,7 +4,7 @@ top: occlusion culling OFF [563] | bottom: occlusion culling ON [488]
 
 ### WIP
 Combined Graph (scaled for better comparison):
-![1_PizzaCornerO](https://user-images.githubusercontent.com/106534414/206745333-f8e674f5-4552-412c-bfb7-e22115cd1d83.png)
+[Insert Image]
 green: occlusion culling OFF | red: occlusion culling ON
 
 Analysis:
