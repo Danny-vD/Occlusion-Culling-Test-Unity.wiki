@@ -1,5 +1,5 @@
 Separate Graph:
-[![3_Block1C](https://user-images.githubusercontent.com/106534414/206522261-f45cf288-a45d-4000-b09a-748c8a44f67b.png)](https://cdn.discordapp.com/attachments/380444460460539905/1060604250096414770/Block.png)
+![image](https://user-images.githubusercontent.com/39270373/210878569-e13a1c2b-bf01-4bc7-828b-f2363fa69ceb.png)
 top: occlusion culling OFF [1666] | bottom: occlusion culling ON [3084]
 
 Combined Graph (scaled for better comparison):
