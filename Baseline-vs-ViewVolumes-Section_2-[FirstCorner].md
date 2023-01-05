@@ -1,5 +1,5 @@
 Seperate Graph:
-[insert image]
+![First Corner](https://user-images.githubusercontent.com/39270373/210873208-56e0daf0-510e-49c8-a6c8-7bb8864d0fe3.png)
 top: Baseline | Bottom: View volumes
 
 Combined Graph:
