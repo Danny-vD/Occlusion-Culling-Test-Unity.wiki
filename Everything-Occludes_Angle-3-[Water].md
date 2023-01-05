@@ -1,6 +1,6 @@
 Separate Graph:
-![3_WaterFixedC](https://user-images.githubusercontent.com/106534414/206860742-b36c2915-910a-420d-9c56-d8818a486093.png)
-top: occlusion culling OFF [1321] | bottom: occlusion culling ON [1441]
+![Water](https://user-images.githubusercontent.com/39270373/210882700-62b75988-3516-4e1f-a4ba-263c517127bc.png)
+top: occlusion culling OFF [1660] | bottom: occlusion culling ON [1586]
 
 Combined Graph (scaled for better comparison):
 ![3_WaterFixedO](https://user-images.githubusercontent.com/106534414/206860747-f8cb49cd-db80-4278-82c9-cdc638b75254.png)
