@@ -1,6 +1,6 @@
 Separate Graph:
 ![image](https://user-images.githubusercontent.com/39087133/210873549-bfa58c8f-6f02-4af2-8129-a484e526563c.png)
-top: occlusion culling OFF [563] | bottom: occlusion culling ON [488]
+top: Baseline [563] | bottom: Everything Occludes [488]
 
 ### WIP
 Combined Graph (scaled for better comparison):
