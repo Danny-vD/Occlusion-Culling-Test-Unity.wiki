@@ -4,7 +4,7 @@ There was a problem while setting up the scene that went unnoticed until recentl
 While everything is supposed to be marked as 'occluder', most of the skyscrapers are not.
 
 ## Update
-The problem has been fixed since, but graphs need to be updated.
+The problem has been fixed since, but the graphs need to be updated.
 
 ***
 This setup sets every object in the scene (with an exception for camera and lights) as an 'occluder' for the purposes of occlusion culling.
