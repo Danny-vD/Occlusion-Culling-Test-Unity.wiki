@@ -1,5 +1,3 @@
-# WIP
-
 Separate Graph:
 ![2_FirstCornerC](https://user-images.githubusercontent.com/106534414/206522183-93413eba-cf24-4899-a9b3-41c3fd755242.png)
 top: occlusion culling OFF [347] | bottom: occlusion culling ON [377]
