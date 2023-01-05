@@ -8,5 +8,6 @@ Combined Graph (scaled for better comparison):
 green: occlusion culling OFF | red: occlusion culling ON
 
 Analysis:
+
 Despite the peak at the beginning of the Occlude All image, the frame rate is the same.
 This raises the question if the Occluder All is more efficient.
