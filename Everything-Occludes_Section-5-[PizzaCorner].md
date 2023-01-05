@@ -1,5 +1,5 @@
 Separate Graph:
-![5_PizzaCornerC](https://user-images.githubusercontent.com/106534414/206522431-6c72f1b5-f7df-4f04-8f85-2c8cf10fe9c3.png)
+![image](https://user-images.githubusercontent.com/39270373/210878864-262f8550-3af8-46bb-bb3c-176df8f23376.png)
 top: occlusion culling OFF [1468] | bottom: occlusion culling ON [2265]
 
 Combined Graph (scaled for better comparison):
