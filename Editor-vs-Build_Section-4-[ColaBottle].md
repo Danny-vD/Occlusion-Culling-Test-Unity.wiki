@@ -8,4 +8,4 @@ green: default | red: development build
 
 ### Analysis
 The graphs are almost identical except that the Development Build has lower frame time, there is nothing remarkable about these graphs.
-N.B. the shift is caused by the Development Build graph having a lot more frames than the Editor graph, the profiler can only show the last 2000 frames, causing the shift.
+N.B. the shift is caused by the Development Build graph having a lot more frames than the Editor graph, the profiler can only show the last 2000 frames which causes the shift.
