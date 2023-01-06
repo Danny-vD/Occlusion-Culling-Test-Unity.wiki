@@ -7,5 +7,5 @@ Combined Graph (scaled for better comparison):
 green: default | red: development build
 
 ### Analysis
-In the graph we can see that the development build performs significantly better than the editor as expected.
+In the graph we can see that the development build performs significantly better than the editor which is to be expected.
 No part of the graph is remarkable.
