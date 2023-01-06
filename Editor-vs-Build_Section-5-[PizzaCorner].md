@@ -8,4 +8,4 @@ green: default | red: development build
 
 ### Analysis
 The graphs are almost identical.
-while the overlay graph may suggest that the editor performed better in this section, if we look at the frame count of the graphs (noted between brackets in the subtext of the 'seperate graph'), we can see that the development build performed a lot better.
+While the overlay graph may suggest that the editor performed better in this section, if we look at the frame count of the graphs (noted between brackets in the subtext of the 'seperate graph'), we can see that the development build performed a lot better.
