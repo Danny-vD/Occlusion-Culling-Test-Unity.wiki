@@ -6,4 +6,6 @@ Combined Graph (scaled for better comparison):
 ![5_PizzaCornerO](https://user-images.githubusercontent.com/106534414/206856908-90a73637-316b-42ec-a2a1-44b833f09cc0.png)
 green: default | red: development build
 
-Analysis:
+### Analysis
+The graphs are almost identical.
+Which the overlay graph may suggest that the editor performed better in this section, if we look at the frame count of the graphs (noted between brackets in the subtext of the 'seperate graph'), we can see that the development build performed a lot better.
