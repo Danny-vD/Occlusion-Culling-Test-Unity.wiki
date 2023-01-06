@@ -152,6 +152,7 @@
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Editor-vs-Build_Section-7-%5BBlock2%5D">Section 7 [Block2]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Editor-vs-Build_Section-8-%5BZoomOut%5D">Section 8 [ZoomOut]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Editor-vs-Build_Section-9-%5BDrop%5D">Section 9 [Drop]</a></li>
+<li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Editor-vs-Build-Conclusion">Editor vs Build Conclusion</a></li>
     </ul>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/default-backface-threshold-vs-minimum-backface-threshold">Default vs minimum backface threshold</a>
     <ul>
