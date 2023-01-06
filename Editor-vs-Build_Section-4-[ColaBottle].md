@@ -6,4 +6,6 @@ Combined Graph (scaled for better comparison):
 ![4_ColaBottleO](https://user-images.githubusercontent.com/106534414/206856885-435d822e-5258-4924-b706-799cac806c2e.png)
 green: default | red: development build
 
-Analysis:
+### Analysis
+The graphs are almost identical except that the Development Build has lower frame time, there is nothing remarkable about these graphs.
+N.B. the shift is caused by the Development Build graph having a lot more frames than the Editor graph, the profiler can only show the last 2000 frames, causing the shift.
