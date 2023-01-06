@@ -7,4 +7,8 @@ Combined Graph (scaled for better comparison):
 green: default | red: development build
 
 ### Analysis
-The peak for the development build seems shorter because the graph is slightly offset because the frame count is over 2000
+The graphs are almost identical except that the Development Build has lower frame time, there is nothing remarkable about these graphs.
+The peak for the development build seems shorter because the graph is slightly offset because the graph is shifted compared to the editor graph.
+
+
+N.B. the shift is caused by the Development Build graph having a lot more frames than the Editor graph, the profiler can only show the last 2000 frames which causes the shift.
