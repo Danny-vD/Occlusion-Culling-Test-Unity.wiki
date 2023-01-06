@@ -6,4 +6,5 @@ Combined Graph (scaled for better comparison):
 ![2_FirstCornerO](https://user-images.githubusercontent.com/106534414/206856849-dabff6d9-1da3-4a3e-9af8-0e21f3fe2d30.png)
 green: default | red: development build
 
-Analysis:
+### Analysis
+The graphs are almost identical except that the Development Build has lower frame time, there is nothing remarkable about these graphs.
