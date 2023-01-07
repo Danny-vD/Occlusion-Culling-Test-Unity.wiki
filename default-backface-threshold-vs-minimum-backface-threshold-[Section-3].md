@@ -6,4 +6,7 @@ Combined Graph (scaled for better comparison):
 ![3_Block1O](https://user-images.githubusercontent.com/106534414/206855846-ff92fde3-0a20-4615-8a13-2ca1b19ce71d.png)
 green: default | red: minimum backface threshold
 
-Analysis: Graphs are identical, theshold has no effect for this section.
+### Analysis
+Both graphs are almost completely identical, there's nothing special to see in this comparison.
+
+While it seems that the Baseline performs slightly better, the results are close enough that the difference is negligible.
