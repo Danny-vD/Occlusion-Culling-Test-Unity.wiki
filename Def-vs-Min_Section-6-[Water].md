@@ -6,4 +6,7 @@ Combined Graph (scaled for better comparison):
 ![6_WaterO](https://user-images.githubusercontent.com/106534414/206855901-1ce32db1-3c29-40ab-a584-2a37c1b92f00.png)
 green: default | red: minimum backface threshold
 
-Analysis:
+### Analysis
+Both graphs are almost completely identical, there's nothing special to see in this comparison.
+
+While it seems that the Baseline performs slightly better, the results are close enough that the difference is negligible.
