@@ -9,4 +9,6 @@ green: default | red: minimum backface threshold
 N.B. The shift in the graph is caused by the profiler only being able to show between 300-2000 frames, any results below or above that would cause a shift in the graphs.
 
 ### Analysis
-Both graphs are almost completely identical, there's nothing special to see in this comparison
+Both graphs are almost completely identical, there's nothing special to see in this comparison.
+
+While it seems that the Baseline performs slightly better, the results are close enough that the difference is negligible.
