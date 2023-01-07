@@ -6,4 +6,7 @@ Combined Graph (scaled for better comparison):
 ![5_PizzaCornerO](https://user-images.githubusercontent.com/106534414/206855877-7d0a27ac-055a-4f95-a556-3d0bf50f0f10.png)
 green: default | red: minimum backface threshold
 
-Analysis:
+### Analysis
+Both graphs are almost completely identical, there's nothing special to see in this comparison.
+
+While it seems that the Baseline performs slightly better, the results are close enough that the difference is negligible.
