@@ -7,7 +7,7 @@ Combined Graph (scaled for better comparison):
 green: default | red: all occluder
 
 ### Analysis
-The graphs are almost identical (only 11 frame difference) except for a 10ms peak in the bottom graph (see explanation below)
+The graphs are almost identical (only 11 frame difference) except for a 8ms peak in the bottom graph (see explanation below)
 
 Further analysis reveals the peak is caused by `Gfx.WaitForPresentOnGfxThread`
 
