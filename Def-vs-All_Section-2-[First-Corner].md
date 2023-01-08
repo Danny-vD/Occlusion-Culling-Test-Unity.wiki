@@ -28,3 +28,8 @@ So to summarize: if the timeline reveals that we're waiting on `Gfx.PresentFrame
 But if the timeline reveals that we are waiting for `Camera.Render`, then we are spending too much time on sending draw calls to the CPU
 
 Timeline for the respective frame:
+![image](https://user-images.githubusercontent.com/39087133/211219186-a6af9591-d621-4c90-8548-7ef96b2ea878.png)
+
+We can see that the render thread is working on (among others) Camera.Render, therefore it is spending too much time sending draw calls to the CPU.
+
+### Preliminary Conclusion
