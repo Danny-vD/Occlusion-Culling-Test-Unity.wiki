@@ -9,4 +9,4 @@ green: default | red: all occluder
 ### Analysis
 The difference is only 67 frames, which is very little.
 
-In this section there is no remarkable performance difference, the different that _is_ there is negligible.
+In this section there is no remarkable performance difference, the difference that _is_ there is negligible.
