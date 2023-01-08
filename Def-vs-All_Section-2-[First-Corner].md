@@ -33,3 +33,6 @@ Timeline for the respective frame:
 We can see that the render thread is working on (among others) Camera.Render, therefore it is spending too much time sending draw calls to the CPU.
 
 ### Preliminary Conclusion
+It would seem that the peak just happened at an unfortunate time with nothing indicating it was directly caused by the difference in Occlusion Culling setup.
+
+Therefore it seems that it is safe to say that the difference in setup has little to no effect in this section.
