@@ -34,4 +34,4 @@ We can see that the render thread is working on (among others) `Camera.Render`, 
 
 ### Preliminary Conclusion:
 It would seem that the peak just happened at an unfortunate time with nothing indicating it was caused by the backface threshold.
-Therefore it seems that it's safe to say that the backface threshold has little to no effect in this section.
+Therefore it seems that it is safe to say that the backface threshold has little to no effect in this section.
