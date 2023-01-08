@@ -6,7 +6,8 @@ Combined Graph (scaled for better comparison):
 ![2_FirstCornerO](https://user-images.githubusercontent.com/106534414/206855815-e8c60da1-5ed6-4f2b-84bf-39a60999e5d0.png)
 green: default | red: minimum backface threshold
 
-Analysis: The graphs are almost identical except for a 10ms peak in the bottom graph (see explanation below)
+### Analysis
+The graphs are almost identical except for a 10ms peak in the bottom graph (see explanation below)
 
 Further analysis reveals the peak is caused by `Gfx.WaitForPresentOnGfxThread`
 
