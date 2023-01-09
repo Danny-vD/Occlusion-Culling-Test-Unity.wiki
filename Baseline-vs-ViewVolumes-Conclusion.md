@@ -5,6 +5,7 @@ Section performance **loss**:
 
 
 2. 103
+Stationary camera
 
 3. 366
 Switches between multiple volumes (needed to get around a corner)
@@ -12,9 +13,17 @@ Switches between multiple volumes (needed to get around a corner)
 4. -5 (negligible)
 didn't switch between any view volumes
 
-
 5. 148
+Switches between multiple volumes
+
 6. 141
+Stationary Camera
+
 7. 359
+Switches between multiple medium sized volumes
+
 8. 87 (barely any difference)
+Stays within 1 volume
+
 9. 64 (negligible)
+Stays within 1 volume
