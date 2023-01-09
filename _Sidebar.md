@@ -191,7 +191,7 @@
 <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Baseline-vs-All-Occluder-Conclusion">Baseline vs All Occluder Conclusion</a></li>
     </ul>
 </li>
-<li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Baseline-vs-view-volumes">Baseline vs View Volumes [WIP]</a>
+<li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Baseline-vs-view-volumes">Baseline vs View Volumes</a>
     <ul>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Baseline-vs-ViewVolumes-Section_1-%5BStart%5D">Section 1 [Start]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Baseline-vs-ViewVolumes-Section_2-%5BFirstCorner%5D">Section 2 [First Corner]</a></li>
