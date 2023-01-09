@@ -200,7 +200,8 @@
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Baseline-vs-ViewVolumes-Section_6-%5BWater%5D">Section 6 [Water]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Baseline-vs-ViewVolumes-Section_7-%5BBlock2%5D">Section 7 [Block2]</a></li>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Baseline-vs-ViewVolumes-Section_8-%5BZoomOut%5D">Section 8 [ZoomOut]</a></li>
-      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Baseline-vs-ViewVolumes-Section_9-%5BDrop%5D">Section 9 [Drop]</a></li>    </ul>
+      <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Baseline-vs-ViewVolumes-Section_9-%5BDrop%5D">Section 9 [Drop]</a></li>   <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Baseline-vs-ViewVolumes-Conclusion">Baseline vs ViewVolumes Conclusion</a></li>
+</ul>
 </li>
     </ul>
 <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Why-did-you-not-make-use-of-the-'Rendering'-module-in-the-profiler%3F">Why did you not make use of the 'Rendering' module in the profiler?</a></li>
