@@ -17,4 +17,4 @@ However, the timeline shows an empty hole in the render thread, which is most li
 Timeline:
 ![image](https://user-images.githubusercontent.com/39087133/211304237-83465884-45db-427d-8452-a08dc18bb383.png)
 
-Judging by the frame count, it appears that the Baseline is performing slightly better.
+Judging by the frame count, it appears that the Baseline is performing better.
