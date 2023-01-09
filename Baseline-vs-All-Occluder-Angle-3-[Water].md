@@ -13,3 +13,6 @@ The graphs are hard to compare because of the peak in the baseline graph, but th
 The peak is caused by `Semaphore.WaitForSignal` and `Gfx.WaitForPresentOnGfxThread`, which, simply put, means the main thread is waiting for the render thread.
 
 However, the timeline shows an empty hole in the render thread, which is most likely a bug in the profiler as per [this forum post](https://forum.unity.com/threads/semaphore-waitforsignal-causing-performance-issues.824580/#post-5466114) which was later confirmed in [this post](https://forum.unity.com/threads/semaphore-waitforsignal-causing-performance-issues.824580/#post-5466114).
+
+Timeline:
+![image](https://user-images.githubusercontent.com/39087133/211288927-c8168d50-42eb-46a7-ac16-f59770c92cd1.png)
