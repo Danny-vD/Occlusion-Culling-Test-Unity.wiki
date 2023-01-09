@@ -3,7 +3,6 @@ Section performance **loss**:
  has a big volume, maybe related?
  switches between multiple volumes.
 
-
 2. 103
 Stationary camera
 
