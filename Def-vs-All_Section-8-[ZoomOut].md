@@ -7,3 +7,6 @@ Combined Graph (scaled for better comparison):
 green: default | red: all occluder
 
 ### Analysis
+The difference is only 51 frames, which is negligible.
+
+In this section there is no remarkable performance difference.
