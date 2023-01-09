@@ -7,3 +7,6 @@ Combined Graph:
 green: Baseline | Red: View Volumes
 
 ### Analysis
+The difference is only 5 frames (in favor of the View Volumes), which is negligible.
+
+In this section there is no performance difference.
