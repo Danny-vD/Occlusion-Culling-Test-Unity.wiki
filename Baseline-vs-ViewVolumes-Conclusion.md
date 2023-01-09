@@ -22,7 +22,7 @@ The difference in frame count is mentioned between brackets.
 Stationary camera
 
 3. [366]
-Switches between multiple volumes (needed to get around a corner)
+Switches between multiple longer volumes (the entire street is a view volume)
 
 4. [-5] (negligible) didn't switch between any view volumes
 
