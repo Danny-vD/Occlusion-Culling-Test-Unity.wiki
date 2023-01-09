@@ -1,4 +1,4 @@
-In this setupp only buildings can occlude other objects (for the purposes of occlusion culling) and everything can be occluded.
+In this setup only buildings can occlude other objects (for the purposes of occlusion culling) and everything can be occluded.
 
 This is setup according to the following rules (in order):
 
