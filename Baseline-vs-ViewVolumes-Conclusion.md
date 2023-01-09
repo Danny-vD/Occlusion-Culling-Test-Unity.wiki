@@ -1,5 +1,12 @@
+In general it seems that adding ViewVolumes to a scene does _not_ increase performance.
+In fact, in some cases it led to a severe performance drop.
 
 
+Closer inspection of the worst sections reveals that in those sections, the camera moves the most.
+As a result, the camera also moves to several view volumes in the same setup.
+
+This led to the hypothesis that it might be better to have bigger view volumes, instead of moving the camera through several in a small amount of time.
+Further analysis will have to prove how correct this is.
 
 ### Statistics
 Section performance **loss**:
