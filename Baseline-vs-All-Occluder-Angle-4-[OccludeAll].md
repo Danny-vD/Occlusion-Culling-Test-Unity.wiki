@@ -9,3 +9,6 @@ green: occlusion culling OFF | red: occlusion culling ON
 ### Analysis
 Despite the peak at the beginning of the Occlude All image, the frame rate is the same.
 This raises the question if the Occluder All is more efficient.
+
+But the overlay graph reveals that the Baseline also has several smaller peaks of its own.
+Which means the peaks are just unfortunate and the performance is basically the same.
