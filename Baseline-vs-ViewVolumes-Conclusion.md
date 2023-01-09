@@ -2,7 +2,7 @@ Section performance loss:
 1. 490
 2. 103
 3. 366
-4. 5 (negligible)
+4. -5 (negligible)
 5. 148
 6. 141
 7. 359
