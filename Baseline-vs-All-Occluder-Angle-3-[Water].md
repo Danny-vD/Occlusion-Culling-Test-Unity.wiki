@@ -16,3 +16,5 @@ However, the timeline shows an empty hole in the render thread, which is most li
 
 Timeline:
 ![image](https://user-images.githubusercontent.com/39087133/211288927-c8168d50-42eb-46a7-ac16-f59770c92cd1.png)
+
+Looking at the frame count of  the individual graphs though, we can see that the difference is negligiable.
