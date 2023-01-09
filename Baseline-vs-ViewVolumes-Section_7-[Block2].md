@@ -3,5 +3,7 @@ Seperate Graph:
 top: Baseline [3220] | Bottom: View volumes [2861]
 
 Combined Graph:
-[insert graph]
+![image](https://user-images.githubusercontent.com/39087133/211306090-65dfb4e0-eece-4e2a-b6f9-34c615849759.png)
 green: Baseline | Red: View Volumes
+
+### Analysis
