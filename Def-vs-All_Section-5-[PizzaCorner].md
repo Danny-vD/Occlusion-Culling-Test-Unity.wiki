@@ -7,5 +7,5 @@ Combined Graph (scaled for better comparison):
 green: default | red: all occluder
 
 ### Analysis
-With a gain of 90 frames, it seems that marking everything as 'Occluder' performs slightly better in this section.
-This could be caused because more objects are culled than in the baseline.
+The difference is only 90 frames, which is still relatively little.
+The difference in setup has little to no effect.
