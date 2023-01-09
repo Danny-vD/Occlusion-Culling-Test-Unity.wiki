@@ -211,5 +211,8 @@
 </ul>
 </li>
     </ul>
+
+***
+
 <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Why-did-you-not-make-use-of-the-'Rendering'-module-in-the-profiler%3F">Why did you not make use of the 'Rendering' module in the profiler?</a></li>
 </ul>
