@@ -1,1 +1,3 @@
 By comparing viewvolume graphs against the baseline graphs, we can figure out if and how much more effiecient it is to spent extra time on placing view volumes manually in a scene.
+
+The goal of view volumes is to increase occlussion culling accuracy if the camera is within one of those volumes, the next pages will analyse whether there is any performance gain/loss from placing view volumes compared to having Unity generate one volume that contains the entire scene.
