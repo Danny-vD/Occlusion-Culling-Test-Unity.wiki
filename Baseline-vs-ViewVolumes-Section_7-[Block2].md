@@ -7,3 +7,4 @@ Combined Graph:
 green: Baseline | Red: View Volumes
 
 ### Analysis
+With a difference of 359 frames, the baseline seems to perform significantly better than the setup with the view volumes.
