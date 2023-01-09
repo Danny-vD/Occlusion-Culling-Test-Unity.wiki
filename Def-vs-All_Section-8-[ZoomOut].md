@@ -4,7 +4,7 @@ top: default [695] | bottom: all occluder [746]
 
 ### WIP
 Combined Graph (scaled for better comparison):
-![8_ZoomOutO](https://user-images.githubusercontent.com/106534414/206856137-0a615d11-b72c-4cc0-9c2e-ef5210e05590.png)
+![image](https://user-images.githubusercontent.com/39087133/211269429-8e62e6b0-7ea0-4ca7-b017-9736c0f0501e.png)
 green: default | red: all occluder
 
 Analysis:
