@@ -33,4 +33,4 @@ And lastly:
 
 ### Why do some buildings not occlude?
 These buildings have a transparent element in them, in the case of the offices and shops these are glass windows.
-But the city hall has open areas between the building and the pillars.
+But the city hall has open areas between the building and the pillars. Marking these buildings as 'Occluder' would mean that it is possible that some parts of the scene are culled despite that you would be able to see them through the transparent/open areas.
