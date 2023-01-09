@@ -1,3 +1,3 @@
-Only buildings as occluder vs every object as occluder.
+[Only buildings as occluder](https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Only-Buildings-Occlude) vs [every object as occluder](https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Everything-Occludes).
 
 The goal of this comparison is to find out if 'lazily' assigning every object as a occluder is (a lot) less performant than taking extra time and care to only assign specific objects as occluders.
