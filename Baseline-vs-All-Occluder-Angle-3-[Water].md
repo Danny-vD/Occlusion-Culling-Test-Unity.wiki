@@ -4,7 +4,7 @@ top: Baseline [1575] | bottom: Everything Occludes [1586]
 
 Combined Graph (scaled for better comparison):
 ![image](https://user-images.githubusercontent.com/39087133/211286664-74612dd5-e00b-4f4e-bc27-e8f917c24f3e.png)
-green: occlusion culling OFF | red: occlusion culling ON
+green: default | red: all occluder
 
 ### Analysis
 The graphs are hard to compare because of the peak in the baseline graph, but the difference in frames is only 11 frames, which is negligible.
