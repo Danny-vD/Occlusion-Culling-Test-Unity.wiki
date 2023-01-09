@@ -7,3 +7,5 @@ Combined Graph:
 green: Baseline | Red: View Volumes
 
 ### Analysis
+The difference between the Baseline and the View Volumes setup is only 87 frames, this is a relatively small amount.
+For this section the performance is mostly the same.
