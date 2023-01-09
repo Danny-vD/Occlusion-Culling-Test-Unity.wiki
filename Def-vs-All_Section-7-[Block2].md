@@ -7,4 +7,5 @@ Combined Graph (scaled for better comparison):
 green: default | red: all occluder
 
 ### Analysis
-Difference 91
+The difference is only 91 frames, which is still relatively little.
+The difference in setup has little to no effect.
