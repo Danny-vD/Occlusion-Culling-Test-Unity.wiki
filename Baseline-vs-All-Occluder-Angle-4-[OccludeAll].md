@@ -4,7 +4,7 @@ top: Baseline [1442] | bottom: Everything Occludes [1442]
 
 Combined Graph (scaled for better comparison):
 ![image](https://user-images.githubusercontent.com/39087133/211289565-bb311308-3f44-421d-8380-e3ab019bac04.png)
-green: occlusion culling OFF | red: occlusion culling ON
+green: default | red: all occluder
 
 ### Analysis
 Despite the peak at the beginning of the Occlude All image, the frame rate is the same.
