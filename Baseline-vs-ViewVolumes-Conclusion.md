@@ -14,26 +14,25 @@ Section performance **loss**:
  has a big volume, maybe related?
  switches between multiple volumes.
 
-2. 103
+2. [103]
 Stationary camera
 
-3. 366
+3. p366]
 Switches between multiple volumes (needed to get around a corner)
 
-4. -5 (negligible)
-didn't switch between any view volumes
+4. [-5] (negligible) didn't switch between any view volumes
 
-5. 148
+5. [148]
 Switches between multiple volumes
 
-6. 141
+6. [141]
 Stationary Camera
 
-7. 359
+7. [359]
 Switches between multiple medium sized volumes
 
-8. 87 (barely any difference)
+8. [87] (barely any difference)
 Stays within 1 volume
 
-9. 64 (negligible)
+9. [64] (negligible)
 Stays within 1 volume
