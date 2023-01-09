@@ -22,6 +22,9 @@
 </li>
     </ul>
 </li>
+
+***
+
 <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Graphs">Graphs</a>
 <ul>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Only-Buildings-Occlude">Only Buildings Occlude</a>
@@ -140,6 +143,9 @@
 </li>
     </ul>
 </li>
+
+***
+
 <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Comparing-Graphs">Comparing Graphs</a>
     <ul>
       <li><a href="https://github.com/Danny-vD/Occlusion-Culling-Test-Unity/wiki/Editor-vs-Build">Editor vs Build</a></li>
