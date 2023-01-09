@@ -3,7 +3,7 @@ Separate Graph:
 top: default [408] | bottom: all occluder [342]
 
 Combined Graph (scaled for better comparison):
-![6_WaterO](https://user-images.githubusercontent.com/106534414/206856093-f816e784-1de9-4daf-9e69-819ec2a2eb1a.png)
+![image](https://user-images.githubusercontent.com/39087133/211261542-03d89689-92dc-4833-8d09-e19765192632.png)
 green: default | red: all occluder
 
 ### Analysis
