@@ -7,6 +7,6 @@ Combined Graph (scaled for better comparison):
 green: default | red: all occluder
 
 ### Analysis
-The difference is only 31 frames, which is very little.
+The difference is only 31 frames, which is negligible.
 
-In this section there is no remarkable performance difference, the difference that _is_ there is negligible.
+In this section there is no remarkable performance difference.
