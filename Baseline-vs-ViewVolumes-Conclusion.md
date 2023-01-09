@@ -10,14 +10,16 @@ Further analysis will have to prove how correct this is.
 
 ### Statistics
 Section performance **loss**:
-1. 490
+The difference in frame count is mentioned between brackets.
+
+1. [490]
  has a big volume, maybe related?
  switches between multiple volumes.
 
 2. [103]
 Stationary camera
 
-3. p366]
+3. [366]
 Switches between multiple volumes (needed to get around a corner)
 
 4. [-5] (negligible) didn't switch between any view volumes
