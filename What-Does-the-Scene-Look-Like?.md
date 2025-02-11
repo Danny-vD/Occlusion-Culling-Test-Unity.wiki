@@ -2,7 +2,7 @@ For the environment I used the [demo scene of the low-poly city pack from the sy
 
 I created a flythrough animation and save profiler data to a file at certain points during the animation.
 
-There are 9 of these points in total (and therefore 9 graphs per flythrough). The imagine below tries to illustrate the path of the camera and the respective sections (with their name) for which a graph was generated.
+There are 9 of these points in total (and therefore 9 graphs per flythrough). The image below tries to illustrate the path of the camera and the respective sections (with their name) for which a graph was generated.
 
 The 9 sections will be described in detail in the next pages.
 
